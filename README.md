@@ -1,10 +1,4 @@
-# Richfield Connect
-
-## Student Information
-- **Student Name:** SAMURA MUDIMULA
-- **Student Number:** 402606937
-- **Module:** Web Technology 512
-- **Assignment Title:** Richfield Connect - Academic Social Engagement Platform
+# Richfield Connect - Academic Social Engagement Platform
 
 ## Application Description
 
