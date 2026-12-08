@@ -1,0 +1,87 @@
+:root {
+  /* Richfield Connect Color Scheme */
+  --richfield-blue: #003087;
+  --richfield-light: #e6f0ff;
+  --text-primary: #555555;
+  --text-secondary: #333333;
+  --bg-white: #FFFFFF;
+  --bg-light: #F5F5F5;
+  --border-color: #e5e5e5;
+  --error-color: #dc3545;
+  --success-color: #28a745;
+
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/1.5 var(--sans);
+  color: var(--text-primary);
+  background: var(--bg-white);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 15px;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* App layout helpers */
+#app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 1 auto;
+}
+
+/* Buttons and links */
+.nav-link {
+  color: white;
+  text-decoration: none;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+.nav-link:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* Footer links */
+footer a {
+  transition: color 0.2s ease;
+}
+footer a:hover {
+  color: #003087 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1023px) {
+  main {
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  main {
+    padding: 0 12px;
+  }
+}
